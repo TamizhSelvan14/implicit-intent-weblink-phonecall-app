@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "com.example.implicitintentweblinkandphonecallapp-merged_res-21:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.implicitintentweblinkandphonecallapp-main-23:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.implicitintentweblinkandphonecallapp-merged_res-21:/drawable_ic_assignment_logo.xml.flat",
+        "source": "com.example.implicitintentweblinkandphonecallapp-main-23:/drawable/ic_assignment_logo.xml"
+    },
+    {
+        "merged": "com.example.implicitintentweblinkandphonecallapp-merged_res-21:/layout_activity_main.xml.flat",
+        "source": "com.example.implicitintentweblinkandphonecallapp-main-23:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.implicitintentweblinkandphonecallapp-merged_res-21:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.implicitintentweblinkandphonecallapp-main-23:/mipmap-anydpi-v26/ic_launcher.xml"
+    }
+]
